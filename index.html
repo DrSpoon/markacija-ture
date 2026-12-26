@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Markacija: proverene ture po Srbiji</title>
+<meta name="description" content="Vođene ture po Srbiji koje smo prvo mi prošli i ocenili. Prva tura: Arilje, peške, biciklom i kupanje na Rzavu.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e4ece9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23d3222a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#sadrzaj">Pređi na sadržaj</a>
+<header class="top">
+  <a class="logo" href="#/"><i class="blaze"></i>Markacija</a>
+  <nav aria-label="Glavni meni">
+    <a href="#/ture">Ture</a>
+    <a href="#/provera">Kako proveravamo</a>
+    <a href="#/vodici">Za vodiče</a>
+  </nav>
+  <a class="btn small" href="#/prijava">Prijavi se</a>
+</header>
+
+<main id="sadrzaj" tabindex="-1">
+
+<!-- POČETNA -->
+<div class="view" id="v-home">
+  <section class="ride" aria-label="Tura u Arilju iz vazduha">
+    <div class="stage">
+      <canvas id="relief" aria-hidden="true"></canvas>
+      <div id="pins" aria-hidden="true"></div>
+    </div>
+    <div class="step intro" data-step>
+      <div>
+        <h1>Prvo mi prođemo stazu. Onda ti.</h1>
+        <p>Ture po Srbiji sa lokalnim vodičima. Svaku lično prođemo i ocenimo pre nego što se pojavi ovde.</p>
+        <p class="acts"><a class="btn" href="#/tura">Pogledaj turu u Arilju</a></p>
+      </div>
+    </div>
+    <div class="step" data-step><article>
+      <time>9.00</time><h2>Crkva Svetog Ahilija</h2>
+      <p>Krećemo peške, od crkve iz 13. veka. Freske su završene 1296. godine, a na njima su i kralj Dragutin, kraljica Katalina i njihovi sinovi.</p>
+    </article></div>
+    <div class="step" data-step><article>
+      <time>10.00</time><h2>Uski vir</h2>
+      <p>Sedamo na bicikle i izlazimo na Rzav. Prvo stajemo kod rečnog ostrva do kog vodi pešački most. Tu se svakog jula održava festival Arlemm.</p>
+    </article></div>
+    <div class="step" data-step><article>
+      <time>10.45</time><h2>Urjak</h2>
+      <p>Najdalja tačka vožnje, pet kilometara od crkve. Predah kraj vode, pa okrećemo nizvodno.</p>
+    </article></div>
+    <div class="step" data-step><article>
+      <time>11.30</time><h2>Bosa noga</h2>
+      <p>Ostavljamo bicikle i ulazimo u vodu. Imamo tri sata za kupanje, ručak i hlad.</p>
+    </article></div>
+    <div class="step last" data-step><article>
+      <time>15.30</time><h2>Nazad u Arilju</h2>
+      <p>Deset kilometara vožnje, šetnja kroz grad i kupanje, sve u jednom danu.</p>
+      <p class="price"><b>3.500 din</b> po osobi, bicikl i kaciga uključeni</p>
+      <p class="acts"><a class="btn" href="#/prijava">Prijavi se za turu</a><a class="lnk" href="#/tura">Sve o turi</a></p>
+    </article></div>
+  </section>
+
+  <section class="how wrap" id="provera">
+    <h2>Kako tura dobije markaciju</h2>
+    <p class="lead">Crveni krug sa belom sredinom planinari već znaju: ovuda je neko prošao i put je dobar. Kod nas znači isto.</p>
+    <ol>
+      <li><h3>Vodič prijavi turu</h3><p>Pošalje rutu, plan dana i cenu. Tražimo i vodičku legitimaciju.</p></li>
+      <li><h3>Prođemo je celu</h3><p>Idemo kao obični gosti, istim putem i istim tempom, i beležimo sve što vidimo.</p></li>
+      <li><h3>Ocenimo i objavimo izveštaj</h3><p>Pet ocena, sa svim manama koje smo našli. Tura ispod 4,0 se ne objavljuje.</p></li>
+      <li><h3>Vraćamo se svake sezone</h3><p>Ako se staza pokvari, prijave zatvaramo dok se ne popravi.</p></li>
+    </ol>
+  </section>
+
+  <section class="report">
+    <div class="wrap">
+      <div class="score"><b>4,6</b><span>naša ocena ture u Arilju<br>primer izveštaja</span></div>
+      <div class="marks" data-marks></div>
+      <div class="notes">
+        <h3>Šta nije savršeno</h3>
+        <p>Oko tri kilometra u svakom smeru idemo putem kojim idu i automobili. Zato je kaciga obavezna, a grupa ima najviše deset ljudi.</p>
+        <p>Posle jakih kiša Rzav naraste i kupanje otpada.</p>
+        <a class="lnk" href="#/tura/izvestaj">Pročitaj ceo izveštaj</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tours wrap" id="ture">
+    <h2>Počinjemo od Arilja</h2>
+    <p class="lead">Jedna tura je otvorena. Ostale su na proveri i ovde vidiš dokle je koja stigla.</p>
+    <ul>
+      <li class="open"><a href="#/tura">
+        <h3>Arilje: peške, biciklom i u vodu</h3>
+        <p>Ceo dan, 10 km vožnje, lagano</p>
+        <span class="st"><i class="blaze"></i>Otvorena, ocena 4,6</span></a></li>
+      <li><div>
+        <h3>Klokoč, pogled na dolinu Rzava</h3>
+        <p>Pešačenje, 5,6 km i 300 m uspona do poletišta za paraglajding</p>
+        <span class="st"><i class="blaze half"></i>Prolazimo stazu</span></div></li>
+      <li><div>
+        <h3>Visočka banja</h3>
+        <p>Kanjon Rzava i topli izvor od 27 °C</p>
+        <span class="st"><i class="blaze none"></i>Prijavljena</span></div></li>
+      <li><div>
+        <h3>Vodena pećina</h3>
+        <p>Kanjon Panjice, između Brekova i Dobrača</p>
+        <span class="st"><i class="blaze none"></i>Prijavljena</span></div></li>
+    </ul>
+  </section>
+
+  <section class="fund">
+    <div class="wrap">
+      <div>
+        <h2>Deo svake prijave ide u staze</h2>
+        <p class="lead">Od 3.500 dinara, 350 ide za oznake, klupe, čišćenje i popravke staze kojom si prošao. Svaki trošak objavljujemo.</p>
+      </div>
+      <div class="split" role="img" aria-label="Od 3.500 dinara: vodič 2.800, staze 350, Markacija 350">
+        <span style="flex:8"><b>2.800</b>vodič i oprema</span><span class="s"><b>350</b>staze</span><span class="m"><b>350</b>Markacija</span>
+      </div>
+      <div class="calc">
+        <label for="ppl">Ako za sezonu dođe <output id="pplv">200</output> ljudi</label>
+        <input id="ppl" type="range" min="10" max="1000" step="10" value="200">
+        <p>za staze u Arilju ostaje <b id="sum">70.000 din</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide wrap">
+    <h2>Vodiš ture u svom kraju?</h2>
+    <div><p class="lead">Prijavi turu bilo gde u Srbiji. Ako prođe proveru, dobijaš stranicu, izveštaj kome ljudi veruju i prijave na jednom mestu.</p>
+    <a class="btn dark" href="#/vodici">Prijavi svoju turu</a></div>
+  </section>
+</div>
+
+<!-- TURA -->
+<div class="view" id="v-tura" hidden>
+  <div class="wrap thead">
+    <h1>Arilje: peške, biciklom i u vodu</h1>
+    <p class="lead">Jutro u gradu, vožnja uz Rzav i popodne na kupalištu Bosa noga.</p>
+  </div>
+  <figure class="map"><div class="mapin">
+    <img src="img/tura.webp" alt="Reljefna karta: ruta od crkve Svetog Ahilija u Arilju uz reku Rzav do kupališta Urjak" width="1649" height="852">
+    <svg id="mapsvg" aria-hidden="true"></svg><div id="mappins"></div></div>
+  </figure>
+  <div class="wrap cols">
+    <div class="body">
+      <dl class="facts">
+        <div><dt>Vožnja</dt><dd>10 km</dd></div>
+        <div><dt>Uspon</dt><dd>oko 120 m</dd></div>
+        <div><dt>Trajanje</dt><dd>9.00 do 15.30</dd></div>
+        <div><dt>Grupa</dt><dd>najviše 10</dd></div>
+      </dl>
+
+      <section><h2>Visina puta do Urjaka</h2>
+        <p>Pređi prstom ili mišem preko profila i na karti ćeš videti gde si.</p>
+        <div class="prof"><svg id="prof" role="img" aria-label="Visinski profil: od 335 do oko 380 metara na 5 kilometara"></svg><output id="profo"></output></div>
+      </section>
+
+      <section><h2>Plan dana</h2>
+        <table><tbody>
+        <tr><th>9.00</th><td><b>Crkva Svetog Ahilija</b>Okupljanje i šetnja kroz centar, pored Stare škole iz 1834. godine.</td></tr>
+        <tr><th>10.00</th><td><b>Bicikli i Uski vir</b>Podešavanje bicikala, pa prva stanica kod rečnog ostrva.</td></tr>
+        <tr><th>10.45</th><td><b>Urjak</b>Najdalja tačka. Voda, predah i okret.</td></tr>
+        <tr><th>11.30</th><td><b>Bosa noga</b>Kupanje, ručak i odmor u hladu. Ručak nije u ceni.</td></tr>
+        <tr><th>14.30</th><td><b>Povratak</b>Lagana vožnja nizvodno do centra, gde vraćamo bicikle.</td></tr>
+        </tbody></table>
+      </section>
+
+      <section class="two"><div><h2>U ceni je</h2><ul><li>lokalni vodič</li><li>bicikl i kaciga</li><li>prilog za staze, 350 din</li></ul></div>
+      <div><h2>Ponesi</h2><ul><li>kupaći i peškir</li><li>patike koje smeju da se pokvase</li><li>vodu i kremu za sunce</li></ul></div></section>
+
+      <section id="izvestaj"><h2>Naš izveštaj</h2>
+        <p class="note">Primer izveštaja. Pravi pišemo kad prođemo turu.</p>
+        <div class="score row"><b>4,6</b><span>prosek pet ocena</span></div>
+        <div class="marks full" data-marks="full"></div>
+      </section>
+    </div>
+
+    <aside id="prijava" class="book">
+      <form id="bookf" novalidate>
+        <h2>Prijavi se</h2>
+        <fieldset><legend>Termin</legend><div id="dates"></div></fieldset>
+        <div class="f cnt"><span id="cl">Broj ljudi</span><div role="group" aria-labelledby="cl"><button type="button" data-d="-1" aria-label="Manje">−</button><output id="cnt">2</output><button type="button" data-d="1" aria-label="Više">+</button></div></div>
+        <div class="f"><label for="bn">Ime i prezime</label><input id="bn" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="bp">Telefon</label><input id="bp" name="tel" type="tel" inputmode="tel" autocomplete="tel" required></div>
+        <p class="tot"><span>Ukupno</span><b id="tot">7.000 din</b></p>
+        <p class="tiny">Od toga <span id="tst">700 din</span> ide za staze. Plaćaš vodiču na početku ture.</p>
+        <button class="btn" type="submit">Prijavi se za turu</button>
+      </form>
+      <div class="done" id="bookd" hidden tabindex="-1"></div>
+    </aside>
+  </div>
+</div>
+
+<!-- VODIČI -->
+<div class="view" id="v-vodici" hidden>
+  <div class="wrap thead"><h1>Ti znaš stazu. Mi dovodimo ljude.</h1>
+  <p class="lead">Prijavi turu iz svog kraja. Javljamo se, dogovaramo dan i prolazimo je sa tobom.</p></div>
+  <div class="wrap cols">
+    <div class="body">
+      <section><h2>Šta gledamo</h2>
+      <table><tbody>
+      <tr><th>Bezbednost</th><td>Opasna mesta, prva pomoć, signal telefona i plan za loše vreme.</td></tr>
+      <tr><th>Staza</th><td>Da li je prohodna, označena i onakva kakva piše u opisu.</td></tr>
+      <tr><th>Vodič</th><td>Legitimacija, poznavanje kraja i odnos prema grupi.</td></tr>
+      <tr><th>Doživljaj</th><td>Da li bismo na ovu turu poveli svoje prijatelje.</td></tr>
+      <tr><th>Cena</th><td>Da li gost dobije ono što je platio.</td></tr>
+      </tbody></table></section>
+      <section><h2>Ako tura ne prođe</h2><p>Dobijaš spisak šta treba popraviti. Kad središ, dolazimo ponovo.</p></section>
+    </div>
+    <aside class="book">
+      <form id="guidef" novalidate>
+        <h2>Prijavi svoju turu</h2>
+        <div class="f"><label for="gn">Ime i prezime</label><input id="gn" autocomplete="name" required></div>
+        <div class="f"><label for="gp">Telefon</label><input id="gp" type="tel" inputmode="tel" autocomplete="tel" required></div>
+        <div class="f"><label for="gm">Mesto</label><input id="gm" placeholder="Na primer Guča" required></div>
+        <div class="f"><label for="gt">Opis ture</label><textarea id="gt" rows="4" required></textarea></div>
+        <label class="ck"><input type="checkbox"> Imam vodičku legitimaciju</label>
+        <button class="btn" type="submit">Prijavi turu</button>
+      </form>
+      <div class="done" id="guided" hidden tabindex="-1"></div>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <p class="logo"><i class="blaze"></i>Markacija</p>
+  <p>Ovo je koncept sajta. Ime, termini, cene i ocene su primeri, a prijave se ne šalju nikome.</p>
+  <p class="src">Karta: Copernicus Sentinel-2 (2026), Terrain Tiles, Overture Maps, © OpenStreetMap contributors.</p>
+</div></footer>
+<script src="app.js"></script>
+</body></html>
